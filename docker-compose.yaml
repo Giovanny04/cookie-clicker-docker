@@ -1,0 +1,4 @@
+services:
+  cookie-clicker:
+    build: .
+    container_name: cookie-clicker-bot
